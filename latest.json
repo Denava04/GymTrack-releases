@@ -1,0 +1,10 @@
+{
+  "versionCode": 2,
+  "versionName": "0.1.1",
+  "size": 31239068,
+  "sha256": "246ee4a3c27e8774490ac35c62afe1f973fc914048f8578a94504bb66d32caf4",
+  "apkUrl": "https://github.com/Denava04/GymTrack-releases/releases/download/v0.1.1/gymtrack-0.1.1.apk",
+  "fileName": "gymtrack-0.1.1.apk",
+  "publishedAt": "2026-11-29T09:26:15Z",
+  "notes": "Primera versión de prueba de GymTrack: base de la app, onboarding, ajustes y actualizaciones dentro de la app. Todavía no incluye rutina ni entrenamiento; eso llega en las siguientes versiones."
+}
