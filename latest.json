@@ -1,10 +1,10 @@
 {
-  "versionCode": 4,
-  "versionName": "0.2.0",
-  "size": 32513745,
-  "sha256": "2115ca32b468908e88cb9b823c44599152b5a96eaa890df558876efc29e5f2db",
-  "apkUrl": "https://github.com/Denava04/GymTrack-releases/releases/download/v0.2.0/gymtrack-0.2.0.apk",
-  "fileName": "gymtrack-0.2.0.apk",
-  "publishedAt": "2026-11-29T16:44:16Z",
-  "notes": "Nuevo diseño Forge y módulos completos de entrenamiento, historial, progreso, cuerpo y logros."
+  "versionCode": 5,
+  "versionName": "0.3.0",
+  "size": 32542741,
+  "sha256": "f14856778d2996e7542558f1e4c9e669c6db4ab4b817af3a1bc6a9eeb9ca816a",
+  "apkUrl": "https://github.com/Denava04/GymTrack-releases/releases/download/v0.3.0/gymtrack-0.3.0.apk",
+  "fileName": "gymtrack-0.3.0.apk",
+  "publishedAt": "2026-11-29T18:14:55Z",
+  "notes": "Rediseño Forge Noir: interfaz futurista con animaciones, gráficas y mapa muscular."
 }
