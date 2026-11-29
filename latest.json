@@ -1,10 +1,10 @@
 {
-  "versionCode": 3,
-  "versionName": "0.1.2",
-  "size": 31294968,
-  "sha256": "86582b72bc257d7e5c59af6dbc8e0dddbd94f70482075e21e3c3e99cfa78dbf9",
-  "apkUrl": "https://github.com/Denava04/GymTrack-releases/releases/download/v0.1.2/gymtrack-0.1.2.apk",
-  "fileName": "gymtrack-0.1.2.apk",
-  "publishedAt": "2026-11-29T11:22:21Z",
-  "notes": "Fase 1: ya puedes configurar tu rutina de lunes a viernes, añadir ejercicios de una biblioteca de 68 ejercicios (búsqueda sin acentos, filtros y ejercicios personalizados) y ajustar series, repeticiones, peso, descanso y notas. Todo se guarda en tu dispositivo y el dashboard refleja tu rutina. Prueba también Buscar actualizaciones en Más."
+  "versionCode": 4,
+  "versionName": "0.2.0",
+  "size": 32513745,
+  "sha256": "2115ca32b468908e88cb9b823c44599152b5a96eaa890df558876efc29e5f2db",
+  "apkUrl": "https://github.com/Denava04/GymTrack-releases/releases/download/v0.2.0/gymtrack-0.2.0.apk",
+  "fileName": "gymtrack-0.2.0.apk",
+  "publishedAt": "2026-11-29T16:44:16Z",
+  "notes": "Nuevo diseño Forge y módulos completos de entrenamiento, historial, progreso, cuerpo y logros."
 }
