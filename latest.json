@@ -1,10 +1,10 @@
 {
-  "versionCode": 6,
-  "versionName": "0.4.0",
-  "size": 32688961,
-  "sha256": "c146bbbb1b57d82246f6e549e73dcebbbd0e563616e10ae89923ad63dcc3f5b9",
-  "apkUrl": "https://github.com/Denava04/GymTrack-releases/releases/download/v0.4.0/gymtrack-0.4.0.apk",
-  "fileName": "gymtrack-0.4.0.apk",
-  "publishedAt": "2026-11-29T21:12:26Z",
-  "notes": "Login con sesion cacheada, copia automatica cada 12 horas a la VPS, cambio de contrasena y rutina inicial de Denis."
+  "versionCode": 7,
+  "versionName": "0.5.0",
+  "size": 32790221,
+  "sha256": "e0cead5ce8b9e91cd8f836dbb2f690f849d43dced7ef1d6960c1648dc280d103",
+  "apkUrl": "https://github.com/Denava04/GymTrack-releases/releases/download/v0.5.0/gymtrack-0.5.0.apk",
+  "fileName": "gymtrack-0.5.0.apk",
+  "publishedAt": "2026-11-29T21:39:29Z",
+  "notes": "Corregido el cierre al abrir: se conservan los constructores de WorkManager/Room que R8 eliminaba al activar copias en segundo plano."
 }
