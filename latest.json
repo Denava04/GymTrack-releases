@@ -1,10 +1,10 @@
 {
-  "versionCode": 7,
-  "versionName": "0.5.0",
-  "size": 32790221,
-  "sha256": "e0cead5ce8b9e91cd8f836dbb2f690f849d43dced7ef1d6960c1648dc280d103",
-  "apkUrl": "https://github.com/Denava04/GymTrack-releases/releases/download/v0.5.0/gymtrack-0.5.0.apk",
-  "fileName": "gymtrack-0.5.0.apk",
-  "publishedAt": "2026-11-29T21:39:29Z",
-  "notes": "Corregido el cierre al abrir: se conservan los constructores de WorkManager/Room que R8 eliminaba al activar copias en segundo plano."
+  "versionCode": 8,
+  "versionName": "0.6.0",
+  "size": 32907333,
+  "sha256": "fe59b98dd4f451539e9abd8360171209d6457b18828ac476c98b84e81419ec26",
+  "apkUrl": "https://github.com/Denava04/GymTrack-releases/releases/download/v0.6.0/gymtrack-0.6.0.apk",
+  "fileName": "gymtrack-0.6.0.apk",
+  "publishedAt": "2026-12-02T21:52:28Z",
+  "notes": "Nuevo tema visual Midnight: tipografia Inter, paneles y navegacion como la web, mapa muscular anatomico y ajustes de fidelidad."
 }
