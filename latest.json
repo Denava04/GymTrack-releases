@@ -1,10 +1,10 @@
 {
-  "versionCode": 8,
-  "versionName": "0.6.0",
-  "size": 32907333,
-  "sha256": "fe59b98dd4f451539e9abd8360171209d6457b18828ac476c98b84e81419ec26",
-  "apkUrl": "https://github.com/Denava04/GymTrack-releases/releases/download/v0.6.0/gymtrack-0.6.0.apk",
-  "fileName": "gymtrack-0.6.0.apk",
-  "publishedAt": "2026-12-02T21:52:28Z",
-  "notes": "Nuevo tema visual Midnight: tipografia Inter, paneles y navegacion como la web, mapa muscular anatomico y ajustes de fidelidad."
+  "versionCode": 9,
+  "versionName": "0.6.1",
+  "size": 32909185,
+  "sha256": "2c8cc4c418fd70d2a6f413df7e35f438b3fe4f7a06655508992b612f7d90a29d",
+  "apkUrl": "https://github.com/Denava04/GymTrack-releases/releases/download/v0.6.1/gymtrack-0.6.1.apk",
+  "fileName": "gymtrack-0.6.1.apk",
+  "publishedAt": "2026-12-03T09:42:41Z",
+  "notes": "Corrige el cierre al abrir la app: captura errores de arranque y de carga del inicio."
 }
